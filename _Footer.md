@@ -12,32 +12,32 @@
 
 2.https://www.wanted.co.kr/wd/55048
 
--자격요건
- -컴퓨터 과학, 정보 시스템 관련 학과의 학사 학위가 있거나 이에 준하는 실질적인 기술 경력
- -데이터를 다루기 위한 Python 혹은 R 등의 프로그래밍 능력
- -SQL의 기본적인 사용 능력
--우대사항
- -건강보험심사평가원의 데이터(HIRA-NPS/NIS)에 대한 경험
- -전자의무기록(Electronic Medical Record) 시스템의 데이터 분석 경험
+- 자격요건
+ - 컴퓨터 과학, 정보 시스템 관련 학과의 학사 학위가 있거나 이에 준하는 실질적인 기술 경력
+ - 데이터를 다루기 위한 Python 혹은 R 등의 프로그래밍 능력
+ - SQL의 기본적인 사용 능력
+- 우대사항
+ - 건강보험심사평가원의 데이터(HIRA-NPS/NIS)에 대한 경험
+ - 전자의무기록(Electronic Medical Record) 시스템의 데이터 분석 경험
 
 3.https://www.wanted.co.kr/wd/86921
 
--자격요건
- -개발 경력 무관
- -빅데이터 처리 경험
- -Hadoop Ecosystem에 대한 이해(HDFS, YARN, MapReduce, HBase, Spark, Hive 등)와 경험
- -Event-Driven System 등을 위한 Kafka 기반의 메시지 시스템 개발 경험
- -대용량 데이터/트래픽 처리 경험
- -JVM언어(Java, Scala) 혹은 Python 개발 경험
- -멤버간 수평 구조 및 유연한 사고
--우대사항
- -Spark, Zeppelin, Airflow, k8s 중 1개 이상 경험해보신 분
- -빅데이터/머신러닝/딥러닝에 대한 관심
- -AWS, GCP 등 프로덕션 환경에서 클라우드 운영해보신 분
- -.net 개발 경험이 있으신 분
- -Open Source를 자주 뜯어 보시는 분
- -Enterprise Data Warehouse (EDW) 및 Data Mart 구축 또는 운영경험
- -게임 도메인에 평소 관심이 많으셨던 분
+- 자격요건
+ - 개발 경력 무관
+ - 빅데이터 처리 경험
+ - Hadoop Ecosystem에 대한 이해(HDFS, YARN, MapReduce, HBase, Spark, Hive 등)와 경험
+ - Event-Driven System 등을 위한 Kafka 기반의 메시지 시스템 개발 경험
+ - 대용량 데이터/트래픽 처리 경험
+ - JVM언어(Java, Scala) 혹은 Python 개발 경험
+ - 멤버간 수평 구조 및 유연한 사고
+- 우대사항
+ - Spark, Zeppelin, Airflow, k8s 중 1개 이상 경험해보신 분
+ - 빅데이터/머신러닝/딥러닝에 대한 관심
+ - AWS, GCP 등 프로덕션 환경에서 클라우드 운영해보신 분
+ - .net 개발 경험이 있으신 분
+ - Open Source를 자주 뜯어 보시는 분
+ - Enterprise Data Warehouse (EDW) 및 Data Mart 구축 또는 운영경험
+ - 게임 도메인에 평소 관심이 많으셨던 분
 
 4.
 https://www.wanted.co.kr/wd/81528
