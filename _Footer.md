@@ -1,5 +1,6 @@
 1.
 https://www.wanted.co.kr/wd/61015
+
 자격요건
 • 데이터 분석을 위한 프로그래밍 코드 작성 가능자 (python, R 택 1)
 • 바이오/식품/헬스케어 도메인 지식 보유자 
@@ -13,6 +14,7 @@ https://www.wanted.co.kr/wd/61015
 
 2.
 https://www.wanted.co.kr/wd/55048
+
 자격요건
 - 컴퓨터 과학, 정보 시스템 관련 학과의 학사 학위가 있거나 이에 준하는 실질적인 기술 경력
 - 데이터를 다루기 위한 Python 혹은 R 등의 프로그래밍 능력
@@ -21,22 +23,9 @@ https://www.wanted.co.kr/wd/55048
 - 건강보험심사평가원의 데이터(HIRA-NPS/NIS)에 대한 경험
 - 전자의무기록(Electronic Medical Record) 시스템의 데이터 분석 경험
 
-https://www.wanted.co.kr/wd/93046
-자격요건
-• 긍정적인 자세와 책임감, 문제를 끝까지 해결하고자 하는 근성
-• 업무에 대하여 타인과 소통에 어려움 없이 문제를 이해하고 설명할 수 있는 능력 
-• 기본적인 사무 업무용 도구(Excel, PowerPoint 등) 활용 능력
-• 데이터 업무 이력 (또는 지식)
-- 신입의 경우 학교, 학원에서 수행한 프로젝트 내용을 지원서에 기술
-- 경력의 경우 업무 수행 내용을 지원서에 기술
-우대사항
-• SQL 사용 경험
-• ETL mapping 경험(경력에 한함)
-• 데이터 BI경험(경력에 한함)
-  ERP, 회계 시스템 구축 경험자 우대(경력에 한함)
-
 3.
 https://www.wanted.co.kr/wd/86921
+
 자격요건
 - 개발 경력 무관
 - 빅데이터 처리 경험
@@ -54,7 +43,9 @@ https://www.wanted.co.kr/wd/86921
 - Enterprise Data Warehouse (EDW) 및 Data Mart 구축 또는 운영경험
 - 게임 도메인에 평소 관심이 많으셨던 분
 
+4.
 https://www.wanted.co.kr/wd/81528
+
 자격요건
 • 게임에 대한 열정 및 게임 산업에 대한 이해 (필수)
 • 논리적이고 체계적인 문제 해결 및 유관부서와 원활한 커뮤니케이션 능력
@@ -69,20 +60,9 @@ https://www.wanted.co.kr/wd/81528
 • 데이터 가공을 통한 지표화 및 시각화 도구 활용 경험
 • 데이터 모니터링 및 분석을 통한 insight 도출 경험
 
-4.
-https://www.wanted.co.kr/wd/43570
-자격요건
-- Computer Science, 수학, 통계 혹은 관련 분야의 학위 혹은 동등한 조건을 갖추신 분
-- SQL 문법의 이해 및 사용 경험이 있으신 분
-우대사항
-- AWS Aurora 혹은 Athena 사용 경험이 있으신 분
-- Apache Hive, Google BigQuery 사용 경험이 있으신 분
-- Python 혹은 R스크립트에 대한 이해가 높으신 분
-- DBMS에 대한 이해가 높으신 분
-- 통계, 데이터 분석 능력이 뛰어나신 분
-
 5.
 https://www.wanted.co.kr/wd/102448
+
 자격요건
 • 실시간 데이터 수집 및 분석 경험이 있으신 분
 • C# 또는 Python 언어에 대한 이해가 있으신 분
@@ -96,6 +76,7 @@ https://www.wanted.co.kr/wd/102448
 
 6.
 https://www.wanted.co.kr/wd/107401
+
 자격요건
 • 스스로 문제를 정의하고 문제 해결을 위한 분석 결과물을 도출하여 솔루션을 제안해 본 경험
 • 데이터에 지나치게 의존하지 않는 균형 잡힌 사고
@@ -110,6 +91,7 @@ https://www.wanted.co.kr/wd/107401
 
 7.
 https://www.wanted.co.kr/wd/105750
+
 자격요건
 • 전공: 컴퓨터 공학, 통계, 수학, 경제 (4년제 학부 졸업 이상)
 • 연차: 비정제 데이터를 다루는 환경에서 최소 1년 이상의 경력  or 그에 준하는 실무 • 능력을 지닌 신입사원 (신입의 경우 포트폴리오 첨부 필수)
@@ -130,6 +112,7 @@ https://www.wanted.co.kr/wd/105750
 
 8.
 https://www.wanted.co.kr/wd/42207
+
 자격요건
 • BI 대시보드, 리포트 개발, 운영 및  ETL 경험
 • DW, DM 설계, 구축 운영 경험
@@ -142,6 +125,7 @@ https://www.wanted.co.kr/wd/42207
 
 9.
 https://www.wanted.co.kr/wd/82387
+
 자격요건
 • 컴퓨터 공학 관련 학과 학사 이상
 • 빅데이터 처리 혹은 인공지능 관련 경력
@@ -156,6 +140,7 @@ https://www.wanted.co.kr/wd/82387
 
 10.
 https://www.wanted.co.kr/wd/73938
+
 [필수 경험 및 역량]
 • 게임 및 관련 서비스에 대한 높은 관심도를 가지신 분
 • Python 을 활용한 개발에 숙련된 능력을 보유하신 분
@@ -166,3 +151,32 @@ https://www.wanted.co.kr/wd/73938
 • 유저 로그 혹은 Google Analytics 4 데이터에 대한 활용 경험이 있으신 분
 • 클라우드 플랫폼(AWS, GCP) 에서의 데이터 엔지니어링 경험이 있으신 분
 • 분산 처리를 활용한 서비스 경험을 가지신 분
+
+11.
+https://www.wanted.co.kr/wd/93046
+
+자격요건
+• 긍정적인 자세와 책임감, 문제를 끝까지 해결하고자 하는 근성
+• 업무에 대하여 타인과 소통에 어려움 없이 문제를 이해하고 설명할 수 있는 능력 
+• 기본적인 사무 업무용 도구(Excel, PowerPoint 등) 활용 능력
+• 데이터 업무 이력 (또는 지식)
+- 신입의 경우 학교, 학원에서 수행한 프로젝트 내용을 지원서에 기술
+- 경력의 경우 업무 수행 내용을 지원서에 기술
+우대사항
+• SQL 사용 경험
+• ETL mapping 경험(경력에 한함)
+• 데이터 BI경험(경력에 한함)
+  ERP, 회계 시스템 구축 경험자 우대(경력에 한함)
+
+12.
+https://www.wanted.co.kr/wd/43570
+
+자격요건
+- Computer Science, 수학, 통계 혹은 관련 분야의 학위 혹은 동등한 조건을 갖추신 분
+- SQL 문법의 이해 및 사용 경험이 있으신 분
+우대사항
+- AWS Aurora 혹은 Athena 사용 경험이 있으신 분
+- Apache Hive, Google BigQuery 사용 경험이 있으신 분
+- Python 혹은 R스크립트에 대한 이해가 높으신 분
+- DBMS에 대한 이해가 높으신 분
+- 통계, 데이터 분석 능력이 뛰어나신 분
